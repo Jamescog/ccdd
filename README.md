@@ -15,8 +15,6 @@ Learning project implementing GNU `dd` in Go.
 - [x] `count=` — copy only N blocks
 - [x] Record counting (full/partial in & out)
 - [x] Status output to stderr (bytes, time, throughput)
-- [x] Buffer accumulation for `ibs != obs`
-- [x] `writeFull` helper (short write safety)
 
 ## Todo
 
